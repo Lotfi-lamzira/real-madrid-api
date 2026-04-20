@@ -1,0 +1,22 @@
+{
+  "players": [
+    { "id": 1, "name": "Kylian Mbappé", "positie": "Aanvaller", "nationaliteit": "Frankrijk", "leeftijd": 25, "rugnummer": 9, "goals_dit_seizoen": 28 },
+    { "id": 2, "name": "Vinicius Jr.", "positie": "Aanvaller", "nationaliteit": "Brazilië", "leeftijd": 23, "rugnummer": 7, "goals_dit_seizoen": 20 },
+    { "id": 3, "name": "Jude Bellingham", "positie": "Middenvelder", "nationaliteit": "Engeland", "leeftijd": 21, "rugnummer": 5, "goals_dit_seizoen": 14 },
+    { "id": 4, "name": "Thibaut Courtois", "positie": "Doelman", "nationaliteit": "België", "leeftijd": 32, "rugnummer": 1, "goals_dit_seizoen": 0 },
+    { "id": 5, "name": "Luka Modric", "positie": "Middenvelder", "nationaliteit": "Kroatië", "leeftijd": 38, "rugnummer": 10, "goals_dit_seizoen": 3 },
+    { "id": 6, "name": "Dani Carvajal", "positie": "Verdediger", "nationaliteit": "Spanje", "leeftijd": 32, "rugnummer": 2, "goals_dit_seizoen": 2 },
+    { "id": 7, "name": "Eder Militao", "positie": "Verdediger", "nationaliteit": "Brazilië", "leeftijd": 26, "rugnummer": 3, "goals_dit_seizoen": 1 },
+    { "id": 8, "name": "Federico Valverde", "positie": "Middenvelder", "nationaliteit": "Uruguay", "leeftijd": 25, "rugnummer": 15, "goals_dit_seizoen": 7 },
+    { "id": 9, "name": "Rodrygo Goes", "positie": "Aanvaller", "nationaliteit": "Brazilië", "leeftijd": 23, "rugnummer": 11, "goals_dit_seizoen": 10 },
+    { "id": 10, "name": "Antonio Rüdiger", "positie": "Verdediger", "nationaliteit": "Duitsland", "leeftijd": 31, "rugnummer": 22, "goals_dit_seizoen": 2 },
+    { "id": 11, "name": "Brahim Diaz", "positie": "Middenvelder", "nationaliteit": "Spanje", "leeftijd": 25, "rugnummer": 21, "goals_dit_seizoen": 5 },
+    { "id": 12, "name": "Lucas Vazquez", "positie": "Verdediger", "nationaliteit": "Spanje", "leeftijd": 32, "rugnummer": 17, "goals_dit_seizoen": 1 }
+  ],
+  "posities": [
+    { "id": 1, "naam": "Doelman", "beschrijving": "Bewaakt het doel en voorkomt tegendoelpunten" },
+    { "id": 2, "naam": "Verdediger", "beschrijving": "Beschermt de verdediging en stopt aanvallen" },
+    { "id": 3, "naam": "Middenvelder", "beschrijving": "Verbindt verdediging en aanval" },
+    { "id": 4, "naam": "Aanvaller", "beschrijving": "Scoort doelpunten en creëert kansen" }
+  ]
+}
