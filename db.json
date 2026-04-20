@@ -1,0 +1,31 @@
+{
+  "players": [
+    { "id": 1,  "name": "Thibaut Courtois",       "positie": "Doelman",    "nationaliteit": "België",    "leeftijd": 32, "rugnummer": 1,  "goals_dit_seizoen": 0, "assists_dit_seizoen": 0 },
+    { "id": 2,  "name": "Andriy Lunin",            "positie": "Doelman",    "nationaliteit": "Oekraïne",  "leeftijd": 25, "rugnummer": 13, "goals_dit_seizoen": 0, "assists_dit_seizoen": 0 },
+    { "id": 3,  "name": "Dani Carvajal",           "positie": "Verdediger", "nationaliteit": "Spanje",    "leeftijd": 32, "rugnummer": 2,  "goals_dit_seizoen": 0, "assists_dit_seizoen": 1 },
+    { "id": 4,  "name": "Eder Militao",            "positie": "Verdediger", "nationaliteit": "Brazilië",  "leeftijd": 26, "rugnummer": 3,  "goals_dit_seizoen": 1, "assists_dit_seizoen": 0 },
+    { "id": 5,  "name": "David Alaba",             "positie": "Verdediger", "nationaliteit": "Oostenrijk","leeftijd": 32, "rugnummer": 4,  "goals_dit_seizoen": 0, "assists_dit_seizoen": 0 },
+    { "id": 6,  "name": "Trent Alexander-Arnold",  "positie": "Verdediger", "nationaliteit": "Engeland",  "leeftijd": 26, "rugnummer": 12, "goals_dit_seizoen": 2, "assists_dit_seizoen": 2 },
+    { "id": 7,  "name": "Raul Asencio",            "positie": "Verdediger", "nationaliteit": "Spanje",    "leeftijd": 21, "rugnummer": 17, "goals_dit_seizoen": 2, "assists_dit_seizoen": 1 },
+    { "id": 8,  "name": "Fran Garcia",             "positie": "Verdediger", "nationaliteit": "Spanje",    "leeftijd": 24, "rugnummer": 20, "goals_dit_seizoen": 0, "assists_dit_seizoen": 1 },
+    { "id": 9,  "name": "Antonio Rüdiger",         "positie": "Verdediger", "nationaliteit": "Duitsland", "leeftijd": 31, "rugnummer": 22, "goals_dit_seizoen": 1, "assists_dit_seizoen": 0 },
+    { "id": 10, "name": "Ferland Mendy",           "positie": "Verdediger", "nationaliteit": "Frankrijk", "leeftijd": 29, "rugnummer": 23, "goals_dit_seizoen": 0, "assists_dit_seizoen": 0 },
+    { "id": 11, "name": "Dean Huijsen",            "positie": "Verdediger", "nationaliteit": "Nederland", "leeftijd": 19, "rugnummer": 24, "goals_dit_seizoen": 2, "assists_dit_seizoen": 0 },
+    { "id": 12, "name": "Jude Bellingham",         "positie": "Middenvelder","nationaliteit": "Engeland", "leeftijd": 21, "rugnummer": 5,  "goals_dit_seizoen": 7, "assists_dit_seizoen": 4 },
+    { "id": 13, "name": "Eduardo Camavinga",       "positie": "Middenvelder","nationaliteit": "Frankrijk","leeftijd": 22, "rugnummer": 6,  "goals_dit_seizoen": 2, "assists_dit_seizoen": 1 },
+    { "id": 14, "name": "Federico Valverde",       "positie": "Middenvelder","nationaliteit": "Uruguay",  "leeftijd": 26, "rugnummer": 8,  "goals_dit_seizoen": 1, "assists_dit_seizoen": 7 },
+    { "id": 15, "name": "Kylian Mbappé",           "positie": "Aanvaller",  "nationaliteit": "Frankrijk", "leeftijd": 26, "rugnummer": 10, "goals_dit_seizoen": 23, "assists_dit_seizoen": 4 },
+    { "id": 16, "name": "Aurélien Tchouaméni",     "positie": "Middenvelder","nationaliteit": "Frankrijk","leeftijd": 25, "rugnummer": 14, "goals_dit_seizoen": 1, "assists_dit_seizoen": 1 },
+    { "id": 17, "name": "Arda Güler",              "positie": "Middenvelder","nationaliteit": "Turkije",  "leeftijd": 20, "rugnummer": 15, "goals_dit_seizoen": 4, "assists_dit_seizoen": 8 },
+    { "id": 18, "name": "Dani Ceballos",           "positie": "Middenvelder","nationaliteit": "Spanje",   "leeftijd": 28, "rugnummer": 19, "goals_dit_seizoen": 0, "assists_dit_seizoen": 0 },
+    { "id": 19, "name": "Brahim Diaz",             "positie": "Middenvelder","nationaliteit": "Spanje",   "leeftijd": 25, "rugnummer": 21, "goals_dit_seizoen": 2, "assists_dit_seizoen": 1 },
+    { "id": 20, "name": "Vinicius Junior",         "positie": "Aanvaller",  "nationaliteit": "Brazilië",  "leeftijd": 24, "rugnummer": 7,  "goals_dit_seizoen": 9, "assists_dit_seizoen": 5 },
+    { "id": 21, "name": "Rodrygo",                 "positie": "Aanvaller",  "nationaliteit": "Brazilië",  "leeftijd": 24, "rugnummer": 11, "goals_dit_seizoen": 3, "assists_dit_seizoen": 5 }
+  ],
+  "posities": [
+    { "id": 1, "naam": "Doelman",     "beschrijving": "Bewaakt het doel en voorkomt tegendoelpunten" },
+    { "id": 2, "naam": "Verdediger",  "beschrijving": "Beschermt de verdediging en stopt aanvallen" },
+    { "id": 3, "naam": "Middenvelder","beschrijving": "Verbindt verdediging en aanval en controleert het spel" },
+    { "id": 4, "naam": "Aanvaller",   "beschrijving": "Scoort doelpunten en creëert kansen voor het team" }
+  ]
+}
